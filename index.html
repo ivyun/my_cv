@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>黃筠庭 | 個人數位履歷</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --accent-color: #4a90e2;
+            --text-dark: #2c3e50;
+            --bg-light: #f8f9fa;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+            margin: 0;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.7;
+            scroll-behavior: smooth; /* 點選導覽列時會平滑捲動 */
+        }
+
+        /* 頂部導覽列 */
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 15px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            margin: 0 20px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        /* 標頭 Header */
+        header {
+            background: var(--primary-gradient);
+            height: 480px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            padding-top: 60px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 6px solid rgba(255, 255, 255, 0.2);
+            object-fit: cover;
+            margin-bottom: 20px;
+            background-color: #fff;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            margin: 10px 0;
+            font-size: 2.8rem;
+            letter-spacing: 4px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* 內容容器 */
+        .container {
+            max-width: 880px;
+            margin: -60px auto 60px;
+            padding: 0 20px;
+        }
+
+        /* 卡片樣式 */
+        .card {
+            background: #ffffff;
+            padding: 45px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+            margin-bottom: 35px;
+        }
+
+        h2 {
+            color: var(--accent-color);
+            font-size: 1.6rem;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 12px;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        /* 技能標籤 */
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill-tag {
+            background: #edf2f7;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: #4a5568;
+            transition: 0.3s;
+        }
+
+        .skill-tag:hover {
+            background: var(--accent-color);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* 經歷項目 */
+        .experience-item {
+            border-left: 3px solid var(--accent-color);
+            padding-left: 20px;
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .experience-title {
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: #e67e22;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin: 0;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #a0aec0;
+            font-size: 0.9rem;
+        }
+
+        /* 手機版優化 */
+        @media (max-width: 600px) {
+            header h1 { font-size: 2rem; }
+            .card { padding: 25px; }
+            nav a { margin: 0 10px; font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#profile">個人特質</a>
+        <a href="#skills">專業技能</a>
+        <a href="#experience">執行經驗</a>
+    </nav>
+
+    <header>
+        <img src="https://via.placeholder.com/160" alt="黃筠庭" class="profile-img">
+        <h1>黃筠庭</h1>
+        <p>國立屏東科技大學 工業管理系</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="profile" class="card">
+            <h2><i class="fas fa-user-circle"></i> 個人特質 Profile</h2>
+            <ul>
+                <li><strong>個性穩定：</strong> 面對挑戰能保持冷靜並堅持完成。</li>
+                <li><strong>積極負責：</strong> 具備負責任的態度，勇於嘗試跨領域挑戰。</li>
+                <li><strong>規劃整理：</strong> 能有效安排工作並進行明確分工，具備邏輯與問題解決能力。</li>
+                <li><strong>主動學習：</strong> 持續強化英語聽力與口說自信，具備高度學習動機。</li>
+            </ul>
+        </section>
+
+        <section id="skills" class="card">
+            <h2><i class="fas fa-tools"></i> 專業技能 Skills</h2>
+            <div class="skill-list">
+                <span class="skill-tag">AutoCAD</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Arduino (感測器應用)</span>
+                <span class="skill-tag">MySQL</span>
+                <span class="skill-tag">IoT 物聯網整合</span>
+                <span class="skill-tag">品質管理 / 生產管理</span>
+            </div>
+        </section>
+
+        <section id="experience" class="card">
+            <h2><i class="fas fa-briefcase"></i> 執行經驗 Experience</h2>
+            
+            <div class="experience-item">
+                <span class="experience-title">物聯網智慧衣架專題</span>
+                <p>整合感測器硬體與 Python 資料分析，建置即時環境監測與狀態判斷機制。</p>
+            </div>
+
+            <div class="experience-item">
+                <span class="experience-title">證照與獲獎</span>
+                <ul>
+                    <li>校內實務專題競賽 － 文創設計類 佳作</li>
+                    <li>工業工程師證照 (品質管理、生產管理、工程經濟)</li>
+                    <li>TQC AutoCAD & Access 專業證照</li>
+                </ul>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        &copy; 2026 黃筠庭 | 屏東科技大學 個人數位履歷
+    </footer>
+
+</body>
+</html>
